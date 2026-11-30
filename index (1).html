@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToolNest – Free Online Tools: Calculators, Image, Text & PDF Tools</title>
+<meta name="description" content="Free online tools that run in your browser: age, percentage and discount calculators, image compressor, resizer, JPG to PNG, image to PDF, word counter, QR code and password generator.">
+<meta property="og:title" content="ToolNest – Free Online Tools"><meta property="og:type" content="website">
+<meta property="og:description" content="12 free tools. No sign-up, no uploads. Your files stay on your device.">
+<meta name="theme-color" content="#6d28d9">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ToolNest","description":"Free online tools that run in your browser."}</script>
+<style>
+:root{--p:#6d28d9;--b:#2563eb;--ink:#1e1b4b;--mut:#5b6178;--line:#e4e2f5;--tint:#f5f3ff;--g:linear-gradient(135deg,#6d28d9,#2563eb)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--b)}h1,h2,h3{line-height:1.2;margin:0 0 .5em;letter-spacing:-.02em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(8px);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--ink);display:flex;gap:8px;align-items:center}
+.logo i{font-style:normal;background:var(--g);border-radius:10px;padding:2px 7px}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--mut);text-decoration:none;font-size:.95rem}nav a:hover{color:var(--p)}
+.hero{padding:48px 0 28px;background:linear-gradient(180deg,var(--tint),#fff)}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);max-width:15em}.hero p{color:var(--mut);max-width:36em;font-size:1.1rem}
+.search{display:flex;max-width:560px;margin-top:20px;border:2px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 6px 24px #6d28d91a}
+.search:focus-within{border-color:var(--p)}.search input{flex:1;border:0;padding:14px 16px;font-size:1rem;background:none;outline:0;min-width:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+.tab{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 16px;font:inherit;font-size:.92rem;cursor:pointer;color:var(--ink)}
+.tab[aria-pressed=true]{background:var(--g);color:#fff;border-color:transparent}
+.cat{margin:26px 0 10px;font-size:1.15rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{display:flex;gap:14px;padding:16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:#fff;transition:border-color .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{border-color:var(--p);box-shadow:0 6px 20px #6d28d91f}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--tint);display:grid;place-items:center;font-size:1.4rem}
+.card b{display:block}.card span{color:var(--mut);font-size:.88rem;line-height:1.4;display:block}
+.empty{color:var(--mut);padding:30px 0}
+.trust{display:flex;gap:10px 24px;flex-wrap:wrap;color:var(--mut);font-size:.92rem;padding:8px 0 40px}
+main{min-height:60vh}#view{padding:28px 0 56px;max-width:760px}
+.back{display:inline-block;margin-bottom:14px;text-decoration:none;font-size:.95rem}
+.panel{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff;box-shadow:0 6px 24px #6d28d90f}
+label{display:block;font-weight:600;font-size:.92rem;margin:12px 0 5px}
+input:not([type=checkbox]):not([type=range]),select,textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus,.btn:focus-visible,.tab:focus-visible,a:focus-visible{outline:3px solid #6d28d94d;outline-offset:1px}
+textarea{min-height:170px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{flex:1 1 140px}
+.chk{display:flex;gap:8px;align-items:center;font-weight:400;margin:6px 0}.chk input{width:18px;height:18px;accent-color:var(--p)}
+.btn{display:inline-block;border:0;border-radius:10px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;background:var(--g);color:#fff;text-decoration:none;margin:12px 8px 0 0}
+.btn.alt{background:var(--tint);color:var(--p)}
+.res{margin-top:16px;padding:14px 16px;background:var(--tint);border-radius:12px;font-size:1.05rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--tint);border-radius:12px;padding:12px;font-size:.85rem;color:var(--mut)}.stat b{display:block;font-size:1.4rem;color:var(--p)}
+.pv{max-width:100%;max-height:340px;border-radius:10px;border:1px solid var(--line);margin-top:12px}
+.err{color:#b91c1c}.note{color:var(--mut);font-size:.9rem}
+.list a,.list div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-size:.92rem}footer .wrap{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--mut);margin-right:14px}
+.pg h2{margin-top:1.4em;font-size:1.15rem}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#home"><i>🧰</i>ToolNest</a>
+<nav aria-label="Main"><a href="#home">Tools</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a><a href="#disclaimer">Disclaimer</a></nav></div></header>
+<main>
+<section id="home">
+<div class="hero"><div class="wrap">
+<h1>Free online tools that work right in your browser</h1>
+<p>Calculate, convert, compress and generate – with no sign-up. Your images and text never leave your device.</p>
+<div class="search" role="search"><input id="q" type="search" placeholder="Search tools, e.g. “compress” or “QR”" aria-label="Search tools" autocomplete="off"></div>
+</div></div>
+<div class="wrap"><div class="tabs" id="tabs" role="group" aria-label="Categories"></div><div id="grid"></div>
+<div class="trust"><span>✔ 100% free</span><span>✔ Files processed locally</span><span>✔ Works on Android &amp; desktop</span></div></div>
+</section>
+<section id="viewbox" hidden><div class="wrap"><div id="view"></div></div></section>
+</main>
+<footer><div class="wrap"><div>© <span id="yr"></span> ToolNest. All rights reserved.</div><div><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#privacy">Privacy Policy</a><a href="#disclaimer">Disclaimer</a></div></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const dl=(b,n)=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)};
+const kb=n=>n>1048576?(n/1048576).toFixed(2)+' MB':(n/1024).toFixed(1)+' KB';
+const loadImg=f=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error('This file could not be read as an image.'));i.src=URL.createObjectURL(f)});
+const toBlob=(c,t,q)=>new Promise(r=>c.toBlob(r,t,q));
+const cvs=(img,w,h,bg)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');if(bg){x.fillStyle=bg;x.fillRect(0,0,w,h)}x.drawImage(img,0,0,w,h);return c};
+const base=f=>f.name.replace(/\.[^.]+$/,'');
+const copy=(t,b)=>navigator.clipboard.writeText(t).then(()=>{const o=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=o,1200)});
+const FILE=(multi)=>`<label for="f">Choose ${multi?'images':'an image'}</label><input id="f" type="file" accept="image/*" ${multi?'multiple':''}>`;
+
+const CATS=['Calculators','Image tools','Text tools','Generators'];
+const TOOLS=[
+{id:'age',cat:0,ic:'🎂',name:'Age Calculator',desc:'Find your exact age in years, months and days.',
+ html:`<label for="d">Date of birth</label><input id="d" type="date"><div id="res" class="res" hidden></div>`,
+ init(){const d=$('#d');d.max=new Date().toISOString().slice(0,10);d.oninput=()=>{const b=new Date(d.value),n=new Date(),r=$('#res');if(!d.value||b>n){r.hidden=true;return}
+  let y=n.getFullYear()-b.getFullYear(),m=n.getMonth()-b.getMonth(),dd=n.getDate()-b.getDate();
+  if(dd<0){m--;dd+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}if(m<0){y--;m+=12}
+  const t=new Date(n.getFullYear(),n.getMonth(),n.getDate());let nb=new Date(n.getFullYear(),b.getMonth(),b.getDate());if(nb<=t)nb.setFullYear(nb.getFullYear()+1);
+  r.hidden=false;r.innerHTML=`<b>${y}</b> years, <b>${m}</b> months, <b>${dd}</b> days<br><span class="note">${Math.floor((t-b)/864e5).toLocaleString()} days lived · next birthday in ${Math.round((nb-t)/864e5)} days</span>`}}},
+{id:'percentage',cat:0,ic:'％',name:'Percentage Calculator',desc:'Percent of a number, ratio as percent, and percent change.',
+ html:`<label>What is <input id="a1" type="number" step="any" style="width:90px;display:inline"> % of <input id="b1" type="number" step="any" style="width:110px;display:inline"> ?</label><div class="res" id="r1">–</div>
+ <label><input id="a2" type="number" step="any" style="width:90px;display:inline"> is what % of <input id="b2" type="number" step="any" style="width:110px;display:inline"> ?</label><div class="res" id="r2">–</div>
+ <label>Change from <input id="a3" type="number" step="any" style="width:90px;display:inline"> to <input id="b3" type="number" step="any" style="width:110px;display:inline"></label><div class="res" id="r3">–</div>`,
+ init(){const v=i=>{const x=$('#'+i).value;return x===''?NaN:+x},f=n=>isFinite(n)?+n.toFixed(4)+'':'–';
+  const go=()=>{$('#r1').textContent=f(v('a1')/100*v('b1'));$('#r2').textContent=isFinite(v('a2')/v('b2'))?f(v('a2')/v('b2')*100)+' %':'–';
+   const c=(v('b3')-v('a3'))/Math.abs(v('a3'))*100;$('#r3').textContent=isFinite(c)?(c>=0?'+':'')+f(c)+' % '+(c>=0?'increase':'decrease'):'–'};
+  $$('input').forEach(i=>i.oninput=go)}},
+{id:'discount',cat:0,ic:'🏷️',name:'Discount Calculator',desc:'Work out the sale price and how much you save.',
+ html:`<div class="row"><div><label for="p">Original price</label><input id="p" type="number" min="0" step="any"></div><div><label for="o">Discount (%)</label><input id="o" type="number" min="0" max="100" step="any"></div><div><label for="t">Extra tax (%) – optional</label><input id="t" type="number" min="0" step="any"></div></div><div id="res" class="res" hidden></div>`,
+ init(){const go=()=>{const p=+$('#p').value,o=+$('#o').value,t=+$('#t').value,r=$('#res');if(!$('#p').value||o>100||o<0){r.hidden=true;return}
+  const s=p*o/100,a=p-s,fin=a*(1+t/100),m=n=>n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+  r.hidden=false;r.innerHTML=`You save <b>${m(s)}</b><br>Final price: <b>${m(fin)}</b>${t?`<br><span class="note">Price after discount ${m(a)} + tax ${m(fin-a)}</span>`:''}`};$$('input').forEach(i=>i.oninput=go)}},
+{id:'image-compressor',cat:1,ic:'🗜️',name:'Image Compressor',desc:'Shrink JPG, PNG or WebP photos while keeping them sharp.',
+ html:`${FILE()}<div class="row"><div><label for="q">Quality: <span id="qv">70</span>%</label><input id="q" type="range" min="10" max="95" value="70"></div><div><label for="fmt">Output</label><select id="fmt"><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option></select></div></div><div id="out"></div><button class="btn" id="dl" hidden>Download</button>`,
+ init(){let f,blob;const run=async()=>{$('#qv').textContent=$('#q').value;if(!f)return;try{const i=await loadImg(f);blob=await toBlob(cvs(i,i.naturalWidth,i.naturalHeight,'#fff'),$('#fmt').value,$('#q').value/100);
+  const pct=Math.round(100-blob.size/f.size*100);$('#out').innerHTML=`<img class="pv" alt="Preview" src="${URL.createObjectURL(blob)}"><p>${kb(f.size)} → <b>${kb(blob.size)}</b> (${pct>=0?pct+'% smaller':-pct+'% larger – try lower quality'})</p>`;$('#dl').hidden=false}catch(e){$('#out').innerHTML=`<p class="err">${e.message}</p>`}};
+  $('#f').onchange=e=>{f=e.target.files[0];run()};$('#q').oninput=run;$('#fmt').onchange=run;
+  $('#dl').onclick=()=>dl(blob,base(f)+'-compressed.'+($('#fmt').value=='image/webp'?'webp':'jpg'))}},
+{id:'image-resizer',cat:1,ic:'📐',name:'Image Resizer',desc:'Change image width and height in pixels.',
+ html:`${FILE()}<p id="info" class="note"></p><div class="row"><div><label for="w">Width (px)</label><input id="w" type="number" min="1" max="10000"></div><div><label for="h">Height (px)</label><input id="h" type="number" min="1" max="10000"></div><div><label for="fmt">Output</label><select id="fmt"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option></select></div></div><label class="chk"><input id="lock" type="checkbox" checked> Keep aspect ratio</label><button class="btn" id="go">Resize &amp; download</button>`,
+ init(){let img,f,r=1;const W=$('#w'),H=$('#h'),I=$('#info');
+  $('#f').onchange=async e=>{f=e.target.files[0];if(!f)return;try{img=await loadImg(f);W.value=img.naturalWidth;H.value=img.naturalHeight;r=img.naturalWidth/img.naturalHeight;I.className='note';I.textContent=`Original: ${img.naturalWidth} × ${img.naturalHeight}px`}catch(x){I.className='err';I.textContent=x.message}};
+  W.oninput=()=>{if($('#lock').checked)H.value=Math.round(W.value/r)};H.oninput=()=>{if($('#lock').checked)W.value=Math.round(H.value*r)};
+  $('#go').onclick=async()=>{const w=+W.value,h=+H.value,t=$('#fmt').value;if(!img){I.className='err';I.textContent='Choose an image first.';return}
+   if(!(w>0&&h>0&&w<=10000&&h<=10000)){I.className='err';I.textContent='Enter a width and height between 1 and 10000.';return}
+   dl(await toBlob(cvs(img,w,h,t=='image/jpeg'?'#fff':null),t,.92),`${base(f)}-${w}x${h}.${t=='image/png'?'png':'jpg'}`)}}},
+{id:'jpg-to-png',cat:1,ic:'🔄',name:'JPG to PNG Converter',desc:'Convert JPG images to lossless PNG files.',
+ html:`${FILE(1)}<div id="out" class="list"></div>`,
+ init(){$('#f').onchange=async e=>{const o=$('#out');o.innerHTML='';for(const f of e.target.files){try{const i=await loadImg(f),b=await toBlob(cvs(i,i.naturalWidth,i.naturalHeight),'image/png'),a=document.createElement('a');
+  a.href=URL.createObjectURL(b);a.download=base(f)+'.png';a.innerHTML=`<span>${base(f)}.png</span><b>Download · ${kb(b.size)}</b>`;o.append(a)}catch(x){o.insertAdjacentHTML('beforeend',`<div class="err">${f.name}: ${x.message}</div>`)}}}}},
+{id:'image-to-pdf',cat:1,ic:'📄',name:'Image to PDF Converter',desc:'Combine one or more images into a single PDF.',
+ html:`${FILE(1)}<div id="out" class="list"></div><button class="btn" id="go">Create PDF</button><p id="msg" class="note"></p>`,
+ init(){let files=[];$('#f').onchange=e=>{files=[...e.target.files];$('#out').innerHTML=files.map((f,i)=>`<div><span>${i+1}. ${f.name}</span><span>${kb(f.size)}</span></div>`).join('')};
+  $('#go').onclick=async()=>{const m=$('#msg');if(!files.length){m.className='err';m.textContent='Choose at least one image.';return}m.className='note';m.textContent='Creating PDF…';
+   try{const im=[];for(const f of files){const i=await loadImg(f),b=await toBlob(cvs(i,i.naturalWidth,i.naturalHeight,'#fff'),'image/jpeg',.92);im.push({w:i.naturalWidth,h:i.naturalHeight,d:new Uint8Array(await b.arrayBuffer())})}
+   dl(makePdf(im),'images.pdf');m.textContent='Done – your PDF was created on this device.'}catch(x){m.className='err';m.textContent=x.message}}}},
+{id:'word-counter',cat:2,ic:'🔢',name:'Word Counter',desc:'Count words, characters, sentences and reading time.',
+ html:`<label for="t">Your text</label><textarea id="t" placeholder="Type or paste text here…"></textarea><div class="stats" id="res"></div>`,
+ init(){const t=$('#t');t.oninput=()=>{const s=t.value,w=s.trim()?s.trim().split(/\s+/).length:0;
+  $('#res').innerHTML=[['Words',w],['Characters',s.length],['Without spaces',s.replace(/\s/g,'').length],['Sentences',(s.match(/[^.!?]+[.!?]+/g)||[]).length],['Paragraphs',s.split(/\n\s*\n/).filter(x=>x.trim()).length],['Reading time',Math.ceil(w/200)+' min']].map(([a,b])=>`<div class="stat"><b>${b}</b>${a}</div>`).join('')};t.oninput()}},
+{id:'case-converter',cat:2,ic:'Aa',name:'Case Converter',desc:'Switch text between upper, lower, title, camel and more.',
+ html:`<label for="t">Your text</label><textarea id="t"></textarea><div id="bs"></div><button class="btn alt" id="cp">Copy text</button>`,
+ init(){const W=s=>s.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[],C={'UPPERCASE':s=>s.toUpperCase(),'lowercase':s=>s.toLowerCase(),'Title Case':s=>s.toLowerCase().replace(/(^|\s)\S/g,m=>m.toUpperCase()),
+  'Sentence case':s=>s.toLowerCase().replace(/(^\s*|[.!?]\s+)(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()),'camelCase':s=>W(s).map((x,i)=>i?x[0].toUpperCase()+x.slice(1):x).join(''),'snake_case':s=>W(s).join('_'),'kebab-case':s=>W(s).join('-')};
+  Object.keys(C).forEach(k=>{const b=document.createElement('button');b.className='btn';b.textContent=k;b.onclick=()=>$('#t').value=C[k]($('#t').value);$('#bs').append(b)});$('#cp').onclick=e=>copy($('#t').value,e.target)}},
+{id:'text-cleaner',cat:2,ic:'🧹',name:'Text Cleaner',desc:'Remove extra spaces, blank lines, duplicates and HTML tags.',
+ html:`<label for="t">Your text</label><textarea id="t"></textarea><label class="chk"><input type="checkbox" data-k="sp" checked> Collapse repeated spaces</label><label class="chk"><input type="checkbox" data-k="trim" checked> Trim each line</label><label class="chk"><input type="checkbox" data-k="blank" checked> Remove blank lines</label><label class="chk"><input type="checkbox" data-k="dup"> Remove duplicate lines</label><label class="chk"><input type="checkbox" data-k="html"> Strip HTML tags</label><label class="chk"><input type="checkbox" data-k="br"> Join all lines into one</label><button class="btn" id="go">Clean text</button><button class="btn alt" id="cp">Copy text</button>`,
+ init(){$('#go').onclick=()=>{const o={};$$('[data-k]').forEach(c=>o[c.dataset.k]=c.checked);let s=$('#t').value;
+  if(o.html)s=s.replace(/<[^>]*>/g,'');if(o.sp)s=s.replace(/[ \t]+/g,' ');if(o.trim)s=s.split('\n').map(l=>l.trim()).join('\n');
+  if(o.dup){const seen=new Set();s=s.split('\n').filter(l=>!seen.has(l)&&seen.add(l)).join('\n')}if(o.blank)s=s.split('\n').filter(l=>l.trim()).join('\n');if(o.br)s=s.replace(/\s*\n+\s*/g,' ').trim();$('#t').value=s};
+  $('#cp').onclick=e=>copy($('#t').value,e.target)}},
+{id:'qr-code-generator',cat:3,ic:'▦',name:'QR Code Generator',desc:'Turn a link or text into a downloadable QR code.',
+ html:`<label for="t">Text or URL</label><input id="t" placeholder="https://example.com"><div class="row"><div><label for="sz">Size</label><select id="sz"><option>256</option><option selected>512</option><option>1024</option></select></div><div><label for="fg">Colour</label><input id="fg" type="color" value="#4c1d95"></div></div><p id="msg" class="err"></p><canvas id="c" hidden style="max-width:100%;height:auto;margin-top:8px"></canvas><br><button class="btn" id="dl" hidden>Download PNG</button>`,
+ init(){const M=$('#msg');if(typeof qrcode=='undefined'){M.textContent='The QR library could not load. Check your internet connection and reload.';return}
+  qrcode.stringToBytes=qrcode.stringToBytesFuncs['UTF-8'];
+  const draw=()=>{const t=$('#t').value.trim(),c=$('#c');M.textContent='';c.hidden=$('#dl').hidden=!t;if(!t)return;
+   try{const q=qrcode(0,'M');q.addData(t);q.make();const n=q.getModuleCount(),m=4,u=Math.max(1,Math.floor(+$('#sz').value/(n+2*m))),S=u*(n+2*m);c.width=c.height=S;const x=c.getContext('2d');
+   x.fillStyle='#fff';x.fillRect(0,0,S,S);x.fillStyle=$('#fg').value;for(let r=0;r<n;r++)for(let k=0;k<n;k++)if(q.isDark(r,k))x.fillRect((k+m)*u,(r+m)*u,u,u)}
+   catch(e){c.hidden=$('#dl').hidden=true;M.textContent='That text is too long for a QR code.'}};
+  $$('input,select').forEach(i=>i.oninput=draw);$('#dl').onclick=async()=>dl(await toBlob($('#c'),'image/png'),'qr-code.png')}},
+{id:'password-generator',cat:3,ic:'🔐',name:'Password Generator',desc:'Create strong random passwords with secure randomness.',
+ html:`<label for="out">Your password</label><input id="out" readonly><p id="st" class="note"></p><label for="len">Length: <span id="lv">16</span></label><input id="len" type="range" min="8" max="64" value="16"><label class="chk"><input type="checkbox" data-k="u" checked> Uppercase (A–Z)</label><label class="chk"><input type="checkbox" data-k="l" checked> Lowercase (a–z)</label><label class="chk"><input type="checkbox" data-k="n" checked> Numbers (0–9)</label><label class="chk"><input type="checkbox" data-k="s" checked> Symbols (!@#…)</label><button class="btn" id="gen">Generate new</button><button class="btn alt" id="cp">Copy</button>`,
+ init(){const S={u:'ABCDEFGHIJKLMNOPQRSTUVWXYZ',l:'abcdefghijklmnopqrstuvwxyz',n:'0123456789',s:'!@#$%^&*()-_=+[]{};:,.?'};
+  const gen=()=>{const L=+$('#len').value,on=$$('[data-k]').filter(c=>c.checked).map(c=>S[c.dataset.k]);$('#lv').textContent=L;
+   if(!on.length){$('#out').value='';$('#st').textContent='Select at least one character type.';return}
+   const all=on.join('');let p;do{p=Array.from(crypto.getRandomValues(new Uint32Array(L)),v=>all[v%all.length]).join('')}while(!on.every(s=>[...s].some(c=>p.includes(c))));
+   const e=L*Math.log2(all.length);$('#out').value=p;$('#st').textContent='Strength: '+(e<50?'Weak':e<70?'Fair':e<100?'Strong':'Very strong')};
+  $$('input[type=range],[data-k]').forEach(i=>i.oninput=gen);$('#gen').onclick=gen;$('#cp').onclick=e=>copy($('#out').value,e.target);gen()}}
+];
+
+function makePdf(im){const enc=new TextEncoder(),parts=[],offs=[];let len=0;
+ const add=x=>{const b=typeof x=='string'?enc.encode(x):x;parts.push(b);len+=b.length};
+ const obj=(i,h,s)=>{offs[i]=len;add(`${i} 0 obj\n${h}\n`);if(s){add('stream\n');add(s);add('\nendstream\n')}add('endobj\n')};
+ add('%PDF-1.4\n');obj(1,'<</Type/Catalog/Pages 2 0 R>>');obj(2,`<</Type/Pages/Count ${im.length}/Kids[${im.map((_,k)=>`${3+3*k} 0 R`).join(' ')}]>>`);
+ im.forEach((g,k)=>{const s=Math.min(515/g.w,762/g.h),w=g.w*s,h=g.h*s,c=enc.encode(`q ${w.toFixed(2)} 0 0 ${h.toFixed(2)} ${((595-w)/2).toFixed(2)} ${((842-h)/2).toFixed(2)} cm /I Do Q`),p=3+3*k;
+  obj(p,`<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</XObject<</I ${p+2} 0 R>>>>/Contents ${p+1} 0 R>>`);
+  obj(p+1,`<</Length ${c.length}>>`,c);obj(p+2,`<</Type/XObject/Subtype/Image/Width ${g.w}/Height ${g.h}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${g.d.length}>>`,g.d)});
+ const n=2+3*im.length,x=len;add(`xref\n0 ${n+1}\n0000000000 65535 f \n`);for(let i=1;i<=n;i++)add(String(offs[i]).padStart(10,'0')+' 00000 n \n');
+ add(`trailer\n<</Size ${n+1}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`);return new Blob(parts,{type:'application/pdf'})}
+
+const PAGES={
+about:['About Us','<p>ToolNest is a collection of free, fast and simple online tools for everyday tasks: quick calculations, image editing, text cleanup and secure password and QR code creation.</p><h2>Our approach</h2><p>Every tool runs inside your browser. Your photos, documents and text are processed on your own device and are never uploaded to our servers. There are no accounts and no hidden fees.</p><h2>Our goal</h2><p>Make useful utilities easy to find and quick to use on any phone or computer. Have an idea for a new tool? <a href="#contact">Tell us</a>.</p>'],
+contact:['Contact Us','<p>Questions, feedback or tool requests are welcome. Email us at <a href="mailto:contact@yourdomain.com">contact@yourdomain.com</a> and we will reply as soon as we can.</p><div class="panel"><label for="n">Your name</label><input id="n"><label for="m">Message</label><textarea id="m"></textarea><button class="btn" id="send">Send by email</button><p class="note">This opens your email app with the message filled in.</p></div>'],
+privacy:['Privacy Policy','<p><b>Last updated:</b> <span class="yr"></span></p><h2>Your files stay with you</h2><p>Images, text and other content you use with our tools are processed locally in your browser. We do not upload, store or view them.</p><h2>Information we collect</h2><p>We do not ask you to create an account and do not collect personal information through the tools. If you email us, we use your message only to reply.</p><h2>Cookies and third parties</h2><p>This site does not set cookies of its own. The QR code tool loads an open-source script from cdnjs (Cloudflare), which may receive your IP address as part of a normal web request. If we add analytics or advertising later, this policy will be updated to describe them.</p><h2>Children</h2><p>This site is not directed at children under 13.</p><h2>Contact</h2><p>For privacy questions, see our <a href="#contact">contact page</a>.</p>'],
+disclaimer:['Disclaimer','<p>The tools on ToolNest are provided "as is" for general information and convenience. We work to keep results accurate, but we do not guarantee that they are error-free or suitable for every purpose.</p><h2>Calculators</h2><p>Age, percentage and discount results are estimates. Check important figures yourself before making financial, legal or medical decisions.</p><h2>Files and passwords</h2><p>Compressed or converted images may differ in quality from the original. Keep backups of important files. Store generated passwords in a password manager.</p><h2>Liability</h2><p>To the extent permitted by law, ToolNest is not liable for any loss arising from use of this site.</p>']};
+
+const BASE='ToolNest',DESC=document.querySelector('meta[name=description]').content,HOME=document.title;
+let cat=-1;
+function renderGrid(){const q=$('#q').value.trim().toLowerCase(),g=$('#grid');let h='';
+ CATS.forEach((c,ci)=>{if(cat>=0&&cat!=ci)return;const t=TOOLS.filter(x=>x.cat==ci&&(x.name+' '+x.desc+' '+c).toLowerCase().includes(q));
+  if(t.length)h+=`<h2 class="cat">${c}</h2><div class="grid">${t.map(x=>`<a class="card" href="#${x.id}"><div class="ic" aria-hidden="true">${x.ic}</div><div><b>${x.name}</b><span>${x.desc}</span></div></a>`).join('')}</div>`});
+ g.innerHTML=h||'<p class="empty">No tools match your search. Try “image”, “text” or “calculator”.</p>'}
+function renderTabs(){$('#tabs').innerHTML=['All',...CATS].map((c,i)=>`<button class="tab" aria-pressed="${cat==i-1}" data-i="${i-1}">${c}</button>`).join('')}
+$('#tabs').onclick=e=>{const b=e.target.closest('.tab');if(b){cat=+b.dataset.i;renderTabs();renderGrid()}};
+$('#q').oninput=()=>{if(location.hash&&location.hash!='#home')location.hash='home';renderGrid()};
+function setMeta(t,d){document.title=t;document.querySelector('meta[name=description]').content=d}
+function route(){const h=location.hash.slice(1)||'home',v=$('#view'),tool=TOOLS.find(x=>x.id==h),pg=PAGES[h];
+ $('#home').hidden=!!(tool||pg);$('#viewbox').hidden=!(tool||pg);scrollTo(0,0);
+ if(tool){setMeta(`${tool.name} – Free Online Tool | ${BASE}`,`${tool.desc} Free, private and works in your browser – no upload needed.`);
+  v.innerHTML=`<a class="back" href="#home">← All tools</a><h1>${tool.name}</h1><p class="note">${tool.desc} Runs on your device – nothing is uploaded.</p><div class="panel">${tool.html}</div>`;tool.init()}
+ else if(pg){setMeta(`${pg[0]} | ${BASE}`,`${pg[0]} for ${BASE}, a collection of free browser-based online tools.`);
+  v.innerHTML=`<a class="back" href="#home">← All tools</a><div class="pg"><h1>${pg[0]}</h1>${pg[1]}</div>`;$$('.yr',v).forEach(e=>e.textContent=new Date().toLocaleDateString(undefined,{year:'numeric',month:'long',day:'numeric'}));
+  const s=$('#send');if(s)s.onclick=()=>location.href=`mailto:contact@yourdomain.com?subject=${encodeURIComponent('Message from '+$('#n').value)}&body=${encodeURIComponent($('#m').value)}`}
+ else setMeta(HOME,DESC)}
+$('#yr').textContent=new Date().getFullYear();renderTabs();renderGrid();addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
